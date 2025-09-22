@@ -1,0 +1,27 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --bg-color: #0E0014;
+
+  --txt-color-primary: #F0F0F0;
+  --txt-color-var1: #00FFD5;
+  --txt-color-var2: #70DB99;
+  --txt-color-var3: #3C56FF;
+  --txt-color-var4: #DB70C7;
+  --txt-color-var5: #FE7B02;
+  --txt-color-var6: #CC00FF;
+  --txt-color-var7: #9370DB;
+
+  --h1: 128px "JetBrains Mono", monospace;
+  --h2: 64px "JetBrains Mono", monospace;
+  --h3: 48px "JetBrains Mono", monospace;
+  --txt-sml: 24px "JetBrains Mono", monospace;
+  --txt-md: 32px "JetBrains Mono", monospace;
+  --txt-lg: 40px 100 "JetBrains Mono", monospace;
+
+
+}
