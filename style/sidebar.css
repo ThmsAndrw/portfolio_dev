@@ -1,6 +1,18 @@
 #sidebar{
-  background-color: #270037;
+  background-color: var(--sidebar-color);
   height: 100vh;
   position: sticky;
   top: 0;
+  padding-block: 40px;
+  font: 600 var(--txt-sml);
+  justify-content: space-between;
+
+  img{
+    width: 40px;
+    height: 40px;
+  }
+}
+
+#links{
+  gap: 30px;
 }

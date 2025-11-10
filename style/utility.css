@@ -1,0 +1,51 @@
+.flex{
+  display: flex;
+}
+
+.flex-column{
+  flex-direction: column;
+}
+
+.flex-wrap{
+  flex-wrap: wrap;
+}
+
+.flex-align-center{
+  align-items: center;
+}
+
+.cyan{
+  color: var(--cyan);
+}
+
+.green{
+  color: var(--green);
+}
+
+.blue{
+  color: var(--blue);
+}
+
+.pink{
+  color: var(--pink);
+}
+
+.orange{
+  color: var(--orange);
+}
+
+.shiny-pink{
+  color: var(--shiny-pink);
+}
+
+.liac{
+  color: var(--liac);
+}
+
+.italic{
+  font-style: italic;
+}
+
+.thin{
+  font-weight: 100;
+}

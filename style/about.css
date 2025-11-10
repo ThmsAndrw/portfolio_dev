@@ -1,0 +1,19 @@
+#about{
+    margin-bottom: 60px;
+}
+
+.abre-chaves-lateral{
+    align-items: start;
+    gap: 10px;
+
+    div{
+        margin-left: 15px;
+        padding-left: 40px;
+        border-left: 3px solid var(--blue);
+
+        p{
+            font: var(--txt-lg);
+            font-weight: 100;
+        }
+    }
+}
